@@ -1,0 +1,128 @@
+project_id,subdomain,deployment_mode,ai_integration_level,team_size,project_duration_months,software_size_fp,integration_complexity,regulatory_compliance_intensity,documentation_burden,interoperability_requirement,testing_rigor,development_process_maturity,estimated_project_cost_usd
+MSP_001,Telemedicine,OnPrem,Assistive,40,9,740,5,2,4,4,1,2,994308.23
+MSP_002,CDSS,OnPrem,Moderate,39,6,929,2,1,1,1,1,4,770851.92
+MSP_003,Health Informatics,Hybrid,Moderate,18,18,151,3,5,2,2,3,1,680268.06
+MSP_004,Telemedicine,OnPrem,None,33,14,279,3,4,5,1,1,2,632193.5
+MSP_005,EHR,Cloud,None,27,24,176,4,4,2,1,2,1,659460.07
+MSP_006,Health Informatics,Hybrid,Moderate,22,19,203,4,4,2,5,5,5,896307.0
+MSP_007,Telemedicine,Hybrid,None,10,16,1573,5,4,2,1,5,4,1402466.81
+MSP_008,Telemedicine,Hybrid,Moderate,18,14,1528,2,4,1,1,5,2,1161095.58
+MSP_009,EHR,OnPrem,Assistive,29,5,1493,3,1,1,5,2,1,1262041.05
+MSP_010,CDSS,Cloud,None,41,5,175,3,5,2,1,4,1,613076.94
+MSP_011,PACS,Hybrid,High,5,16,213,5,4,5,5,4,3,1098940.92
+MSP_012,Health Informatics,Cloud,None,31,4,562,2,4,1,1,1,4,538652.4
+MSP_013,Telemedicine,OnPrem,Assistive,36,4,1052,3,2,2,1,3,3,964818.6
+MSP_014,Health Informatics,Hybrid,None,40,8,654,1,5,1,1,3,5,691726.47
+MSP_015,CDSS,Hybrid,None,20,22,918,5,2,3,4,2,2,1216288.36
+MSP_016,EHR,Cloud,None,9,13,377,2,1,2,4,4,2,568119.27
+MSP_017,CDSS,Hybrid,None,15,18,1336,2,5,4,3,4,3,1300698.55
+MSP_018,EHR,Hybrid,None,36,12,619,3,2,3,2,3,2,776458.95
+MSP_019,Health Informatics,OnPrem,None,37,7,194,3,1,4,1,4,5,537547.78
+MSP_020,CDSS,Hybrid,Moderate,28,11,1357,5,4,4,3,4,1,1512263.97
+MSP_021,Telemedicine,Hybrid,Moderate,9,5,1632,3,2,3,2,3,3,1194274.91
+MSP_022,PACS,Hybrid,Assistive,9,20,105,3,5,5,3,2,3,826871.58
+MSP_023,Health Informatics,OnPrem,Assistive,22,7,831,1,3,3,4,4,1,852033.22
+MSP_024,Health Informatics,Cloud,Assistive,26,11,1502,1,1,5,5,4,3,1099283.56
+MSP_025,Telemedicine,Cloud,High,6,24,1294,2,5,5,3,5,3,1242984.75
+MSP_026,EHR,OnPrem,High,30,16,1553,5,3,3,1,1,2,1435838.95
+MSP_027,CDSS,Hybrid,None,25,13,794,5,2,4,2,3,1,984020.88
+MSP_028,EHR,OnPrem,None,5,15,720,4,4,2,5,5,1,967912.31
+MSP_029,EHR,Cloud,Assistive,8,20,1299,4,3,5,3,3,1,1259379.97
+MSP_030,Telemedicine,Hybrid,Assistive,21,9,344,2,1,4,4,5,3,545935.39
+MSP_031,Telemedicine,Cloud,Assistive,31,17,491,1,4,5,3,1,1,679046.72
+MSP_032,Health Informatics,Cloud,Assistive,35,22,1113,1,3,2,1,1,5,828072.74
+MSP_033,PACS,Cloud,None,20,16,1229,2,4,4,5,4,2,1278291.65
+MSP_034,PACS,OnPrem,Assistive,15,13,285,2,5,3,4,2,4,717497.26
+MSP_035,CDSS,Cloud,Assistive,40,7,954,1,4,1,5,3,4,843296.87
+MSP_036,EHR,OnPrem,None,21,9,707,2,4,1,5,3,3,907726.03
+MSP_037,EHR,OnPrem,Moderate,16,23,943,1,2,3,2,3,5,965324.54
+MSP_038,CDSS,Hybrid,None,21,15,1728,4,2,2,2,5,1,1512270.45
+MSP_039,EHR,Hybrid,High,5,10,211,5,3,1,2,1,2,631077.54
+MSP_040,Telemedicine,Cloud,None,16,12,1792,4,5,3,5,4,2,1375495.54
+MSP_041,CDSS,Cloud,High,24,16,853,3,3,4,3,5,1,1142501.04
+MSP_042,Health Informatics,Hybrid,High,38,15,1408,3,2,2,3,4,2,1259671.94
+MSP_043,Telemedicine,Cloud,High,32,18,810,2,4,5,5,2,2,936764.76
+MSP_044,PACS,Hybrid,Moderate,33,9,614,1,5,4,4,1,4,812247.8
+MSP_045,Health Informatics,Hybrid,Moderate,25,17,1405,3,5,3,5,4,2,1355169.72
+MSP_046,Telemedicine,OnPrem,Moderate,9,13,1262,3,2,5,5,3,5,1196988.76
+MSP_047,PACS,Cloud,Moderate,19,23,327,1,4,3,1,1,4,615026.34
+MSP_048,PACS,OnPrem,None,41,7,1293,3,3,1,2,2,5,1111981.98
+MSP_049,Telemedicine,OnPrem,Assistive,6,7,1375,2,3,1,4,5,1,1186211.59
+MSP_050,EHR,Hybrid,Assistive,37,13,747,1,2,5,5,2,5,890005.9
+MSP_051,EHR,Cloud,High,30,14,1672,4,1,5,1,1,4,1244667.36
+MSP_052,EHR,Cloud,Assistive,15,18,1182,3,2,4,2,4,5,1078455.86
+MSP_053,Telemedicine,Cloud,Assistive,33,12,653,4,3,1,3,1,2,809413.27
+MSP_054,Telemedicine,Cloud,Moderate,35,23,98,4,5,2,4,5,5,856215.85
+MSP_055,Telemedicine,Cloud,Assistive,6,13,1240,5,5,1,1,5,3,1092828.27
+MSP_056,Telemedicine,Hybrid,None,8,6,439,5,1,1,4,5,1,648755.47
+MSP_057,CDSS,Hybrid,Assistive,29,6,1381,4,4,2,2,5,3,1375135.53
+MSP_058,CDSS,Cloud,Assistive,41,24,983,5,1,3,2,2,1,1026510.42
+MSP_059,EHR,Cloud,Assistive,5,6,882,3,4,1,3,2,5,761856.07
+MSP_060,EHR,Hybrid,Assistive,29,23,361,5,2,5,3,2,2,884329.81
+MSP_061,Telemedicine,OnPrem,Assistive,10,9,1303,4,3,3,4,3,2,1212546.17
+MSP_062,CDSS,Cloud,Assistive,29,5,365,4,4,2,2,5,3,720746.07
+MSP_063,CDSS,OnPrem,Assistive,28,10,798,5,3,3,5,4,3,1271842.18
+MSP_064,Telemedicine,Cloud,Moderate,8,16,1518,3,5,4,1,4,1,1339502.41
+MSP_065,CDSS,OnPrem,Assistive,30,12,1663,4,3,2,5,5,5,1618461.56
+MSP_066,CDSS,OnPrem,High,38,20,1781,2,5,1,1,4,5,1596587.17
+MSP_067,CDSS,Cloud,High,36,16,1727,5,4,1,4,2,4,1513784.59
+MSP_068,PACS,OnPrem,Assistive,6,12,1036,4,2,5,2,3,4,1171635.48
+MSP_069,EHR,OnPrem,Assistive,14,17,424,4,4,1,2,3,3,820956.15
+MSP_070,CDSS,Hybrid,Assistive,13,24,1523,3,3,4,1,1,3,1342355.32
+MSP_071,EHR,Cloud,High,21,12,1458,5,3,2,4,4,3,1388583.42
+MSP_072,PACS,OnPrem,Moderate,10,7,1783,1,1,4,1,4,1,1474689.91
+MSP_073,Health Informatics,Hybrid,Moderate,36,12,1199,1,1,1,4,4,1,986888.6
+MSP_074,EHR,Cloud,Assistive,33,21,323,3,3,5,4,3,2,876294.05
+MSP_075,EHR,Cloud,Moderate,34,8,944,4,1,4,5,4,3,1038928.73
+MSP_076,PACS,Hybrid,Assistive,12,23,850,5,5,3,4,5,1,1404492.51
+MSP_077,PACS,OnPrem,Moderate,5,16,1529,3,5,2,2,3,1,1524921.71
+MSP_078,Telemedicine,OnPrem,None,38,16,755,4,4,5,4,3,5,1108927.03
+MSP_079,CDSS,OnPrem,Moderate,15,10,645,3,4,2,5,1,2,956547.83
+MSP_080,Telemedicine,OnPrem,High,29,23,217,5,3,3,2,4,3,976880.8
+MSP_081,Telemedicine,Cloud,None,38,4,1516,4,1,2,1,5,3,1008830.57
+MSP_082,PACS,OnPrem,Moderate,6,10,1379,3,2,2,5,4,4,1312038.81
+MSP_083,Telemedicine,Hybrid,None,5,12,150,5,3,3,1,5,4,557863.28
+MSP_084,EHR,Cloud,Moderate,5,14,826,1,5,1,3,5,2,835082.81
+MSP_085,EHR,Hybrid,None,10,13,905,5,2,1,2,4,5,906377.5
+MSP_086,EHR,OnPrem,High,6,7,887,1,3,2,1,3,2,846585.16
+MSP_087,Telemedicine,Cloud,None,35,8,1660,2,2,1,4,1,5,1107825.38
+MSP_088,CDSS,Cloud,High,27,6,339,5,1,3,1,1,3,570125.37
+MSP_089,EHR,Cloud,Moderate,41,16,606,4,1,5,4,2,1,961791.4
+MSP_090,CDSS,OnPrem,Moderate,34,11,391,5,2,1,4,3,4,905995.3
+MSP_091,EHR,OnPrem,Moderate,40,15,499,4,1,1,1,4,1,762230.67
+MSP_092,Telemedicine,Cloud,Moderate,13,16,1640,4,1,1,1,3,4,1143053.62
+MSP_093,CDSS,Hybrid,High,15,18,1698,2,2,3,4,1,1,1389481.55
+MSP_094,PACS,Hybrid,Assistive,36,15,156,1,2,2,3,2,2,506465.81
+MSP_095,PACS,Hybrid,Moderate,14,17,1167,1,3,3,1,5,4,1028372.7
+MSP_096,CDSS,Cloud,None,7,16,480,2,1,1,5,5,5,549839.46
+MSP_097,PACS,Cloud,Moderate,29,17,411,1,2,2,2,2,3,613139.09
+MSP_098,EHR,Hybrid,None,34,16,582,3,3,3,1,5,1,856192.35
+MSP_099,EHR,Cloud,Assistive,40,10,414,4,5,3,5,4,2,947452.1
+MSP_100,Health Informatics,OnPrem,Assistive,39,9,923,5,4,3,1,5,5,1129808.29
+MSP_101,Health Informatics,Hybrid,Assistive,9,20,1792,3,5,4,3,5,4,1470750.74
+MSP_102,Telemedicine,Cloud,Assistive,33,11,1088,5,2,3,5,4,1,1172065.38
+MSP_103,PACS,OnPrem,Moderate,36,15,1323,5,3,5,3,2,2,1614107.08
+MSP_104,Health Informatics,OnPrem,Moderate,30,8,928,5,3,3,3,4,2,1150437.06
+MSP_105,Telemedicine,Hybrid,Assistive,35,13,103,3,5,2,2,2,1,563617.3
+MSP_106,Telemedicine,Cloud,Moderate,36,15,224,2,5,2,1,2,5,554234.72
+MSP_107,CDSS,Hybrid,High,21,17,542,5,5,2,3,4,4,1058735.54
+MSP_108,PACS,Cloud,None,6,15,499,2,4,3,5,3,1,802156.71
+MSP_109,EHR,Cloud,None,21,11,1525,3,3,2,1,3,4,1085460.29
+MSP_110,Health Informatics,Hybrid,None,12,24,1530,1,3,5,5,2,3,1209709.54
+MSP_111,CDSS,Cloud,Moderate,9,14,1549,4,5,3,3,3,1,1528589.37
+MSP_112,EHR,OnPrem,Assistive,9,20,1176,4,2,5,3,1,3,1118467.13
+MSP_113,PACS,OnPrem,Moderate,30,19,1036,1,2,4,1,4,1,1111595.29
+MSP_114,CDSS,Cloud,Moderate,23,15,1196,2,5,2,4,3,2,1128542.05
+MSP_115,EHR,Cloud,Assistive,24,22,779,3,2,2,1,5,5,826400.03
+MSP_116,Health Informatics,OnPrem,High,32,6,1232,3,2,4,2,3,4,1097020.19
+MSP_117,Telemedicine,Hybrid,Moderate,25,23,1446,5,3,2,4,3,1,1402146.67
+MSP_118,Telemedicine,Hybrid,Assistive,28,21,1392,2,2,2,1,1,5,982605.49
+MSP_119,CDSS,Cloud,Assistive,8,14,1135,5,5,5,3,1,3,1229673.09
+MSP_120,CDSS,Hybrid,Assistive,36,19,179,3,5,3,3,2,5,849502.22
+MSP_121,CDSS,Hybrid,None,21,14,1326,5,2,1,1,2,4,1156417.73
+MSP_122,Telemedicine,Hybrid,None,10,9,710,2,3,3,2,2,2,719766.93
+MSP_123,EHR,Hybrid,High,35,20,1359,1,5,3,2,2,3,1259354.99
+MSP_124,PACS,Cloud,Assistive,32,9,1007,1,4,5,4,4,3,1008865.54
+MSP_125,EHR,Cloud,Assistive,6,10,1595,2,2,4,5,1,4,1008965.44
+MSP_126,CDSS,Hybrid,Moderate,12,14,662,5,3,1,5,2,2,1015176.02
+MSP_127,PACS,OnPrem,Assistive,5,21,1681,1,4,1,1,1,2,1277925.15

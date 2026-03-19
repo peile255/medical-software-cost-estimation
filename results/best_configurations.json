@@ -1,0 +1,360 @@
+[
+  {
+    "model_name": "GA_BP_no_XAI",
+    "folds": [
+      {
+        "fold": 1,
+        "best_config": {
+          "hidden_layer_sizes": [
+            14
+          ],
+          "activation": "logistic",
+          "alpha": 0.001,
+          "learning_rate_init": 0.0005
+        },
+        "objective_components": {
+          "mae_pct": 4.578578847771837,
+          "complexity_penalty": 0.706,
+          "stability_penalty": 0.0,
+          "objective_score": 4.705658847771837
+        }
+      },
+      {
+        "fold": 2,
+        "best_config": {
+          "hidden_layer_sizes": [
+            14
+          ],
+          "activation": "logistic",
+          "alpha": 0.001,
+          "learning_rate_init": 0.0005
+        },
+        "objective_components": {
+          "mae_pct": 5.540976580128473,
+          "complexity_penalty": 0.706,
+          "stability_penalty": 0.0,
+          "objective_score": 5.668056580128473
+        }
+      },
+      {
+        "fold": 3,
+        "best_config": {
+          "hidden_layer_sizes": [
+            16,
+            8
+          ],
+          "activation": "relu",
+          "alpha": 0.002,
+          "learning_rate_init": 0.0008
+        },
+        "objective_components": {
+          "mae_pct": 6.642153009525721,
+          "complexity_penalty": 1.646,
+          "stability_penalty": 0.0,
+          "objective_score": 6.938433009525721
+        }
+      },
+      {
+        "fold": 4,
+        "best_config": {
+          "hidden_layer_sizes": [
+            10,
+            6
+          ],
+          "activation": "logistic",
+          "alpha": 0.002,
+          "learning_rate_init": 0.0005
+        },
+        "objective_components": {
+          "mae_pct": 6.1002576136986315,
+          "complexity_penalty": 1.714,
+          "stability_penalty": 0.0,
+          "objective_score": 6.408777613698631
+        }
+      },
+      {
+        "fold": 5,
+        "best_config": {
+          "hidden_layer_sizes": [
+            20
+          ],
+          "activation": "relu",
+          "alpha": 0.001,
+          "learning_rate_init": 0.0008
+        },
+        "objective_components": {
+          "mae_pct": 4.337888332851611,
+          "complexity_penalty": 0.63,
+          "stability_penalty": 0.0,
+          "objective_score": 4.451288332851611
+        }
+      },
+      {
+        "fold": 6,
+        "best_config": {
+          "hidden_layer_sizes": [
+            12,
+            6
+          ],
+          "activation": "relu",
+          "alpha": 0.001,
+          "learning_rate_init": 0.0008
+        },
+        "objective_components": {
+          "mae_pct": 6.037434567181472,
+          "complexity_penalty": 0.622,
+          "stability_penalty": 0.0,
+          "objective_score": 6.149394567181472
+        }
+      },
+      {
+        "fold": 7,
+        "best_config": {
+          "hidden_layer_sizes": [
+            14
+          ],
+          "activation": "logistic",
+          "alpha": 0.001,
+          "learning_rate_init": 0.0005
+        },
+        "objective_components": {
+          "mae_pct": 2.0988780495345365,
+          "complexity_penalty": 0.706,
+          "stability_penalty": 0.0,
+          "objective_score": 2.2259580495345364
+        }
+      },
+      {
+        "fold": 8,
+        "best_config": {
+          "hidden_layer_sizes": [
+            10,
+            6
+          ],
+          "activation": "logistic",
+          "alpha": 0.002,
+          "learning_rate_init": 0.0005
+        },
+        "objective_components": {
+          "mae_pct": 5.518524254257345,
+          "complexity_penalty": 1.714,
+          "stability_penalty": 0.0,
+          "objective_score": 5.827044254257345
+        }
+      },
+      {
+        "fold": 9,
+        "best_config": {
+          "hidden_layer_sizes": [
+            20
+          ],
+          "activation": "relu",
+          "alpha": 0.001,
+          "learning_rate_init": 0.0008
+        },
+        "objective_components": {
+          "mae_pct": 7.806121929293833,
+          "complexity_penalty": 0.63,
+          "stability_penalty": 0.0,
+          "objective_score": 7.9195219292938335
+        }
+      },
+      {
+        "fold": 10,
+        "best_config": {
+          "hidden_layer_sizes": [
+            14
+          ],
+          "activation": "logistic",
+          "alpha": 0.001,
+          "learning_rate_init": 0.0005
+        },
+        "objective_components": {
+          "mae_pct": 7.25874977358113,
+          "complexity_penalty": 0.706,
+          "stability_penalty": 0.0,
+          "objective_score": 7.38582977358113
+        }
+      }
+    ]
+  },
+  {
+    "model_name": "Proposed_GA_BP",
+    "folds": [
+      {
+        "fold": 1,
+        "best_config": {
+          "hidden_layer_sizes": [
+            14
+          ],
+          "activation": "logistic",
+          "alpha": 0.001,
+          "learning_rate_init": 0.0005
+        },
+        "objective_components": {
+          "mae_pct": 4.578578847771837,
+          "complexity_penalty": 0.706,
+          "stability_penalty": 0.9930555555555555,
+          "objective_score": 4.824825514438504
+        }
+      },
+      {
+        "fold": 2,
+        "best_config": {
+          "hidden_layer_sizes": [
+            14
+          ],
+          "activation": "logistic",
+          "alpha": 0.001,
+          "learning_rate_init": 0.0005
+        },
+        "objective_components": {
+          "mae_pct": 5.540976580128473,
+          "complexity_penalty": 0.706,
+          "stability_penalty": 0.9930555555555555,
+          "objective_score": 5.78722324679514
+        }
+      },
+      {
+        "fold": 3,
+        "best_config": {
+          "hidden_layer_sizes": [
+            16,
+            8
+          ],
+          "activation": "relu",
+          "alpha": 0.002,
+          "learning_rate_init": 0.0008
+        },
+        "objective_components": {
+          "mae_pct": 6.642153009525721,
+          "complexity_penalty": 1.646,
+          "stability_penalty": 0.9930555555555555,
+          "objective_score": 7.057599676192388
+        }
+      },
+      {
+        "fold": 4,
+        "best_config": {
+          "hidden_layer_sizes": [
+            10,
+            6
+          ],
+          "activation": "logistic",
+          "alpha": 0.002,
+          "learning_rate_init": 0.0005
+        },
+        "objective_components": {
+          "mae_pct": 6.1002576136986315,
+          "complexity_penalty": 1.714,
+          "stability_penalty": 0.9930555555555555,
+          "objective_score": 6.527944280365298
+        }
+      },
+      {
+        "fold": 5,
+        "best_config": {
+          "hidden_layer_sizes": [
+            20
+          ],
+          "activation": "relu",
+          "alpha": 0.001,
+          "learning_rate_init": 0.0008
+        },
+        "objective_components": {
+          "mae_pct": 4.337888332851611,
+          "complexity_penalty": 0.63,
+          "stability_penalty": 0.9930555555555555,
+          "objective_score": 4.570454999518278
+        }
+      },
+      {
+        "fold": 6,
+        "best_config": {
+          "hidden_layer_sizes": [
+            12,
+            6
+          ],
+          "activation": "relu",
+          "alpha": 0.001,
+          "learning_rate_init": 0.0008
+        },
+        "objective_components": {
+          "mae_pct": 6.037434567181472,
+          "complexity_penalty": 0.622,
+          "stability_penalty": 0.9930555555555555,
+          "objective_score": 6.268561233848138
+        }
+      },
+      {
+        "fold": 7,
+        "best_config": {
+          "hidden_layer_sizes": [
+            14
+          ],
+          "activation": "logistic",
+          "alpha": 0.001,
+          "learning_rate_init": 0.0005
+        },
+        "objective_components": {
+          "mae_pct": 2.0988780495345365,
+          "complexity_penalty": 0.706,
+          "stability_penalty": 0.9930555555555555,
+          "objective_score": 2.345124716201203
+        }
+      },
+      {
+        "fold": 8,
+        "best_config": {
+          "hidden_layer_sizes": [
+            10,
+            6
+          ],
+          "activation": "logistic",
+          "alpha": 0.002,
+          "learning_rate_init": 0.0005
+        },
+        "objective_components": {
+          "mae_pct": 5.518524254257345,
+          "complexity_penalty": 1.714,
+          "stability_penalty": 0.9930555555555555,
+          "objective_score": 5.9462109209240115
+        }
+      },
+      {
+        "fold": 9,
+        "best_config": {
+          "hidden_layer_sizes": [
+            20
+          ],
+          "activation": "relu",
+          "alpha": 0.001,
+          "learning_rate_init": 0.0008
+        },
+        "objective_components": {
+          "mae_pct": 7.806121929293833,
+          "complexity_penalty": 0.63,
+          "stability_penalty": 0.9930555555555555,
+          "objective_score": 8.038688595960501
+        }
+      },
+      {
+        "fold": 10,
+        "best_config": {
+          "hidden_layer_sizes": [
+            14
+          ],
+          "activation": "logistic",
+          "alpha": 0.001,
+          "learning_rate_init": 0.0005
+        },
+        "objective_components": {
+          "mae_pct": 7.25874977358113,
+          "complexity_penalty": 0.706,
+          "stability_penalty": 0.9930555555555555,
+          "objective_score": 7.504996440247797
+        }
+      }
+    ]
+  }
+]
